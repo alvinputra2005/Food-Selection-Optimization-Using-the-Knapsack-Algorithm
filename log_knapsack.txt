@@ -1,0 +1,256 @@
+2025-12-10 20:56:00,976 — INFO — Program dimulai.
+2025-12-10 20:56:01,006 — INFO — Dataset berhasil dibaca.
+2025-12-10 20:56:01,013 — INFO — === DATASET ===
+2025-12-10 20:56:01,013 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 20:56:01,013 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 20:56:01,013 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 20:56:01,013 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 20:56:01,014 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 20:56:01,014 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 20:56:01,014 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 20:56:01,015 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 20:56:01,015 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 20:56:09,862 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:56:09,940 — INFO — Hasil DP: protein=72.7, waktu=0.07799935340881348
+2025-12-10 20:56:11,924 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:56:11,924 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 20:56:12,686 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:56:12,755 — INFO — Hasil DP: protein=72.7, waktu=0.06801843643188477
+2025-12-10 20:56:13,468 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 20:56:16,811 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:56:16,880 — INFO — Hasil DP: protein=72.7, waktu=0.06802582740783691
+2025-12-10 20:56:16,880 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:56:16,880 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 20:56:27,886 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:56:27,955 — INFO — Hasil DP: protein=72.7, waktu=0.06700253486633301
+2025-12-10 20:56:28,709 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:56:28,750 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 20:56:45,084 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:56:45,153 — INFO — Hasil DP: protein=72.7, waktu=0.06780529022216797
+2025-12-10 20:57:05,883 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 20:57:10,445 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:57:10,513 — INFO — Hasil DP: protein=72.7, waktu=0.06799483299255371
+2025-12-10 20:57:10,513 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:57:10,513 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 20:58:05,233 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:58:05,300 — INFO — Hasil DP: protein=72.7, waktu=0.0670163631439209
+2025-12-10 20:58:05,300 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:58:05,301 — INFO — Hasil Greedy: protein=80.225, waktu=0.001008749008178711
+2025-12-10 20:59:00,538 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:59:00,606 — INFO — Hasil DP: protein=72.7, waktu=0.06801366806030273
+2025-12-10 20:59:14,178 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:59:14,178 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 20:59:23,895 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:59:23,963 — INFO — Hasil DP: protein=72.7, waktu=0.06802535057067871
+2025-12-10 20:59:31,282 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:59:31,350 — INFO — Hasil DP: protein=72.7, waktu=0.0679929256439209
+2025-12-10 20:59:31,721 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:59:31,788 — INFO — Hasil DP: protein=72.7, waktu=0.06702494621276855
+2025-12-10 20:59:41,333 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 20:59:54,873 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 20:59:54,939 — INFO — Hasil DP: protein=72.7, waktu=0.06601452827453613
+2025-12-10 20:59:54,940 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 20:59:54,940 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 21:02:49,962 — INFO — Program dimulai.
+2025-12-10 21:02:49,969 — INFO — Dataset berhasil dibaca.
+2025-12-10 21:02:49,970 — INFO — === DATASET ===
+2025-12-10 21:02:49,970 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 21:02:49,971 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 21:02:49,971 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 21:02:49,971 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 21:02:49,971 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 21:02:49,971 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 21:02:49,971 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 21:02:49,971 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 21:02:49,972 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 21:13:02,807 — INFO — Program dimulai.
+2025-12-10 21:13:02,816 — INFO — Dataset berhasil dibaca.
+2025-12-10 21:13:02,818 — INFO — === DATASET ===
+2025-12-10 21:13:02,818 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 21:13:02,819 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 21:13:02,819 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 21:13:02,820 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 21:13:02,820 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 21:13:02,821 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 21:13:02,821 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 21:13:02,821 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 21:13:02,822 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 21:13:13,267 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 21:13:13,337 — INFO — Hasil DP: protein=72.7, waktu=0.06899213790893555
+2025-12-10 21:13:14,839 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 21:13:14,840 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 21:13:17,620 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 21:13:17,691 — INFO — Hasil DP: protein=72.7, waktu=0.07066106796264648
+2025-12-10 21:13:18,300 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 21:13:18,300 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 21:13:18,833 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 21:13:18,833 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 21:13:19,535 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 21:13:22,387 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-10 21:13:22,457 — INFO — Hasil DP: protein=72.7, waktu=0.06811332702636719
+2025-12-10 21:13:22,457 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-10 21:13:22,458 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-10 21:13:31,480 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:13:32,316 — INFO — Hasil DP: protein=132.0, waktu=0.8357555866241455
+2025-12-10 21:13:33,272 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:13:33,273 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:15:49,319 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 21:15:53,286 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:15:54,095 — INFO — Hasil DP: protein=132.0, waktu=0.8080058097839355
+2025-12-10 21:15:54,096 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:15:54,096 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:16:47,295 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:16:48,111 — INFO — Hasil DP: protein=132.0, waktu=0.8141324520111084
+2025-12-10 21:17:10,614 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:17:10,615 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:17:24,022 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 21:33:25,135 — INFO — Program dimulai.
+2025-12-10 21:33:25,163 — INFO — Dataset berhasil dibaca.
+2025-12-10 21:33:25,170 — INFO — === DATASET ===
+2025-12-10 21:33:25,170 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 21:33:25,171 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 21:33:25,171 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 21:33:25,171 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 21:33:25,172 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 21:33:25,172 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 21:33:25,172 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 21:33:25,172 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 21:33:25,172 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 21:36:13,742 — INFO — Program dimulai.
+2025-12-10 21:36:13,751 — INFO — Dataset berhasil dibaca.
+2025-12-10 21:36:13,752 — INFO — === DATASET ===
+2025-12-10 21:36:13,753 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 21:36:13,753 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 21:36:13,754 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 21:36:13,754 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 21:36:13,755 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 21:36:13,755 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 21:36:13,755 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 21:36:13,756 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 21:36:13,756 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 21:36:21,414 — INFO — Program dimulai.
+2025-12-10 21:36:21,423 — INFO — Dataset berhasil dibaca.
+2025-12-10 21:36:21,424 — INFO — === DATASET ===
+2025-12-10 21:36:21,424 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 21:36:21,425 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 21:36:21,425 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 21:36:21,425 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 21:36:21,426 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 21:36:21,426 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 21:36:21,426 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 21:36:21,427 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 21:36:21,427 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 21:36:38,707 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:36:39,544 — INFO — Hasil DP: protein=132.0, waktu=0.8370826244354248
+2025-12-10 21:36:41,918 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:36:41,919 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:36:43,617 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:36:44,468 — INFO — Hasil DP: protein=132.0, waktu=0.8501737117767334
+2025-12-10 21:36:44,499 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:36:44,500 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.000997304916381836
+2025-12-10 21:36:45,061 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:36:45,062 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:36:46,015 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:36:46,852 — INFO — Hasil DP: protein=132.0, waktu=0.8358824253082275
+2025-12-10 21:36:46,866 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:36:47,702 — INFO — Hasil DP: protein=132.0, waktu=0.8349039554595947
+2025-12-10 21:36:48,871 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:36:48,872 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:36:49,838 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:36:50,668 — INFO — Hasil DP: protein=132.0, waktu=0.8296220302581787
+2025-12-10 21:36:53,956 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:36:54,796 — INFO — Hasil DP: protein=132.0, waktu=0.8402135372161865
+2025-12-10 21:36:54,797 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:36:54,798 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:41:18,974 — INFO — Program dimulai.
+2025-12-10 21:41:19,000 — INFO — Dataset berhasil dibaca.
+2025-12-10 21:41:19,006 — INFO — === DATASET ===
+2025-12-10 21:41:19,006 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-10 21:41:19,006 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-10 21:41:19,006 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-10 21:41:19,007 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-10 21:41:19,007 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-10 21:41:19,007 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-10 21:41:19,007 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-10 21:41:19,007 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-10 21:41:19,007 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-10 21:41:40,729 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:41:41,550 — INFO — Hasil DP: protein=132.0, waktu=0.8215057849884033
+2025-12-10 21:41:56,760 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:41:56,760 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-10 21:42:09,291 — INFO — DP Table ditampilkan ke GUI.
+2025-12-10 21:42:36,677 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-10 21:42:37,512 — INFO — Hasil DP: protein=132.0, waktu=0.8329145908355713
+2025-12-10 21:42:37,512 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-10 21:42:37,512 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-11 14:05:23,542 — INFO — Program dimulai.
+2025-12-11 14:05:23,584 — INFO — Dataset berhasil dibaca.
+2025-12-11 14:05:23,589 — INFO — === DATASET ===
+2025-12-11 14:05:23,589 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-11 14:05:23,590 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-11 14:05:23,590 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-11 14:05:23,591 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-11 14:05:23,591 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-11 14:05:23,591 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-11 14:05:23,592 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-11 14:05:23,592 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-11 14:05:23,593 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-11 14:05:32,016 — INFO — Menjalankan DP dengan kapasitas 10000.
+2025-12-11 14:05:32,084 — INFO — Hasil DP: protein=72.7, waktu=0.06730818748474121
+2025-12-11 14:08:06,186 — INFO — Menjalankan Greedy dengan kapasitas 10000.
+2025-12-11 14:08:06,188 — INFO — Hasil Greedy: protein=80.225, waktu=0.0
+2025-12-11 14:14:48,450 — INFO — Menjalankan DP dengan kapasitas 50000.
+2025-12-11 14:14:48,852 — INFO — Hasil DP: protein=132.0, waktu=0.3999974727630615
+2025-12-11 14:15:27,505 — INFO — Menjalankan Greedy dengan kapasitas 50000.
+2025-12-11 14:15:27,507 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-11 14:16:11,015 — INFO — Menjalankan DP dengan kapasitas 50000.
+2025-12-11 14:16:11,411 — INFO — Hasil DP: protein=132.0, waktu=0.39499354362487793
+2025-12-11 14:16:12,341 — INFO — Menjalankan Greedy dengan kapasitas 50000.
+2025-12-11 14:16:12,342 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-11 14:25:04,354 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-11 14:25:05,164 — INFO — Hasil DP: protein=132.0, waktu=0.8089592456817627
+2025-12-11 14:25:55,823 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-11 14:25:56,628 — INFO — Hasil DP: protein=132.0, waktu=0.8042011260986328
+2025-12-11 14:27:04,323 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-11 14:27:04,323 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-11 17:05:03,468 — INFO — Program dimulai.
+2025-12-11 17:05:03,484 — INFO — Dataset berhasil dibaca.
+2025-12-11 17:05:03,488 — INFO — === DATASET ===
+2025-12-11 17:05:03,488 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-11 17:05:03,488 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-11 17:05:03,489 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-11 17:05:03,489 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-11 17:05:03,490 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-11 17:05:03,490 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-11 17:05:03,490 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-11 17:05:03,490 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-11 17:05:03,490 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-11 17:05:40,002 — INFO — Menjalankan DP dengan kapasitas 50000.
+2025-12-11 17:05:40,184 — INFO — Hasil DP: protein=132.0, waktu=0.1813957691192627
+2025-12-11 17:06:09,210 — INFO — Menjalankan Greedy dengan kapasitas 50000.
+2025-12-11 17:06:09,211 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-11 17:07:16,533 — INFO — Menjalankan DP dengan kapasitas 50000.
+2025-12-11 17:07:16,717 — INFO — Hasil DP: protein=132.0, waktu=0.18410491943359375
+2025-12-11 17:07:16,717 — INFO — Menjalankan Greedy dengan kapasitas 50000.
+2025-12-11 17:07:16,717 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-12 16:09:23,583 — INFO — Program dimulai.
+2025-12-12 16:09:23,624 — INFO — Dataset berhasil dibaca.
+2025-12-12 16:09:23,634 — INFO — === DATASET ===
+2025-12-12 16:09:23,635 — INFO — Egg, whole, raw — Protein 12.3 — Harga 3120.0
+2025-12-12 16:09:23,635 — INFO — Tempeh — Protein 14.0 — Harga 1200.0
+2025-12-12 16:09:23,635 — INFO — Tofu — Protein 8.0 — Harga 1000.0
+2025-12-12 16:09:23,635 — INFO — Chicken breast, raw — Protein 23.1 — Harga 2800.0
+2025-12-12 16:09:23,636 — INFO — Mackerel, raw — Protein 21.0 — Harga 4000.0
+2025-12-12 16:09:23,636 — INFO — Spinach, raw — Protein 2.9 — Harga 800.0
+2025-12-12 16:09:23,636 — INFO — Rice, white, raw — Protein 2.7 — Harga 1300.0
+2025-12-12 16:09:23,636 — INFO — Mung beans, raw — Protein 22.0 — Harga 2500.0
+2025-12-12 16:09:23,636 — INFO — Milk powder — Protein 26.0 — Harga 7000.0
+2025-12-12 16:09:46,141 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-12 16:09:46,492 — INFO — Hasil DP: protein=132.0, waktu=0.3510000705718994
+2025-12-12 16:09:48,410 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-12 16:09:48,410 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
+2025-12-12 16:09:50,501 — INFO — DP Table ditampilkan ke GUI.
+2025-12-12 16:09:54,744 — INFO — Menjalankan DP dengan kapasitas 100000.
+2025-12-12 16:09:55,094 — INFO — Hasil DP: protein=132.0, waktu=0.3500187397003174
+2025-12-12 16:09:55,095 — INFO — Menjalankan Greedy dengan kapasitas 100000.
+2025-12-12 16:09:55,095 — INFO — Hasil Greedy: protein=131.99999999999997, waktu=0.0
